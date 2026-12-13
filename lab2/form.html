@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Forms</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Registration Forms</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eum?</p>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#book-registration">Book Registration</a>
+            <a href="#student-registration">Student Registration</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="book-registration">
+
+            <h2>1. Book Registration</h2>
+
+            <p>Enter the following information to register a book.</p>
+
+            <form action="#" method="post">
+
+                <div class="form-group">
+                    <label for="book-title">Book Title</label>
+                    <input
+                        type="text"
+                        id="book-title"
+                        name="book-title"
+                        placeholder="Enter book title"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="author">Author Name</label>
+                    <input
+                        type="text"
+                        id="author"
+                        name="author"
+                        placeholder="Enter author name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="isbn">ISBN Number</label>
+                    <input
+                        type="text"
+                        id="isbn"
+                        name="isbn"
+                        placeholder="Enter ISBN number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="category">Book Category</label>
+                    <select id="category" name="category" required>
+                        <option value="">Select category</option>
+                        <option value="programming">Programming</option>
+                        <option value="science">Science</option>
+                        <option value="mathematics">Mathematics</option>
+                        <option value="fiction">Fiction</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="price">Book Price (NPR)</label>
+                    <input
+                        type="number"
+                        id="price"
+                        name="price"
+                        placeholder="Enter book price"
+                        min="0"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="publication-date">Publication Date</label>
+                    <input
+                        type="date"
+                        id="publication-date"
+                        name="publication-date">
+                </div>
+
+                <div class="form-group">
+                    <label for="book-cover">Upload Book Cover</label>
+                    <input
+                        type="file"
+                        id="book-cover"
+                        name="book-cover"
+                        accept="image/*">
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Book Description</label>
+                    <textarea
+                        id="description"
+                        name="description"
+                        rows="4"
+                        placeholder="Enter book description"></textarea>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Register Book</button>
+                    <button type="reset" class="reset-btn">Reset Form</button>
+                </div>
+
+            </form>
+
+        </section>
+
+
+        <section id="student-registration">
+
+            <h2>2. Student Registration</h2>
+
+            <p>Fill in your personal and academic information.</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+
+                <div class="form-group">
+                    <label for="student-name">Full Name</label>
+                    <input
+                        type="text"
+                        id="student-name"
+                        name="student-name"
+                        placeholder="Enter your full name"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@gmail.com"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="Enter phone number"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="dob">Date of Birth</label>
+                    <input
+                        type="date"
+                        id="dob"
+                        name="dob"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label>Gender</label>
+
+                    <div class="radio-group">
+                        <label>
+                            <input type="radio" name="gender" value="male" required>
+                            Male
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="female">
+                            Female
+                        </label>
+
+                        <label>
+                            <input type="radio" name="gender" value="other">
+                            Other
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="course">Select Course</label>
+                    <select id="course" name="course" required>
+                        <option value="">Select your course</option>
+                        <option value="computer-engineering">Computer Engineering</option>
+                        <option value="civil-engineering">Civil Engineering</option>
+                        <option value="electrical-engineering">Electrical Engineering</option>
+                        <option value="electronics-engineering">Electronics Engineering</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="semester">Semester</label>
+                    <select id="semester" name="semester" required>
+                        <option value="">Select semester</option>
+                        <option value="1">First Semester</option>
+                        <option value="2">Second Semester</option>
+                        <option value="3">Third Semester</option>
+                        <option value="4">Fourth Semester</option>
+                        <option value="5">Fifth Semester</option>
+                        <option value="6">Sixth Semester</option>
+                        <option value="7">Seventh Semester</option>
+                        <option value="8">Eighth Semester</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address</label>
+                    <textarea
+                        id="address"
+                        name="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                        required></textarea>
+                </div>
+
+                <div class="form-group">
+                    <label for="student-photo">Upload Student Photo</label>
+                    <input
+                        type="file"
+                        id="student-photo"
+                        name="student-photo"
+                        accept="image/*"
+                        required>
+                </div>
+
+                <div class="form-group">
+                    <label for="documents">Upload Documents (Optional)</label>
+                    <input
+                        type="file"
+                        id="documents"
+                        name="documents"
+                        accept=".pdf,.jpg,.jpeg,.png">
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input
+                            type="checkbox"
+                            name="terms"
+                            required>
+                        I agree to the terms and conditions.
+                    </label>
+                </div>
+
+                <div class="form-buttons">
+                    <button type="submit">Register Student</button>
+                    <button type="reset" class="reset-btn">Reset Form</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>HTML Practical | Web Technology</p>
+    </footer>
+
+</body>
+</html>
